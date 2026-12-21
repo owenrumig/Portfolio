@@ -121,7 +121,7 @@ export const OrumigScrollBackground: React.FC<OrumigScrollBackgroundProps> = ({ 
   return (
     <>
       {/* Top Slim Scroll Progress Line */}
-      <div className="fixed top-0 left-0 w-full h-[3px] z-[60] pointer-events-none bg-slate-100/30">
+      <div className="fixed top-0 left-0 w-full h-[3px] z-[60] pointer-events-none bg-neutral-800/30">
         <div
           className={`h-full ${currentTheme.primaryBg} transition-all duration-75 ease-out shadow-xs`}
           style={{
@@ -174,7 +174,7 @@ export const OrumigScrollBackground: React.FC<OrumigScrollBackgroundProps> = ({ 
 
         {/* Concentric Orbital Ring */}
         <div
-          className="absolute top-1/3 left-1/2 -translate-x-1/2 w-[700px] h-[700px] border border-slate-300/40 rounded-full opacity-40 transition-transform duration-150 ease-out"
+          className="absolute top-1/3 left-1/2 -translate-x-1/2 w-[700px] h-[700px] border border-slate-700/40 rounded-full opacity-40 transition-transform duration-150 ease-out"
           style={{
             transform: `translate(-50%, ${scrollY * 0.08}px) rotate(${scrollY * 0.05}deg) scale(${
               0.95 + scrollProgress * 0.1

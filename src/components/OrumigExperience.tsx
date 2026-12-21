@@ -12,7 +12,7 @@ export const OrumigExperience: React.FC<OrumigExperienceProps> = ({ currentTheme
   const descendingJobs = ORUMIG_DATA.careerJobs;
 
   return (
-    <section id="career" className="py-24 bg-white/80 backdrop-blur-xs scroll-mt-20 relative z-10">
+    <section id="career" className="py-24 bg-black/80 backdrop-blur-xs scroll-mt-20 relative z-10">
       <div className="max-w-6xl mx-auto px-6">
         {/* Section Header */}
         <div className="flex flex-col items-center text-center mb-16 max-w-3xl mx-auto">
@@ -21,11 +21,11 @@ export const OrumigExperience: React.FC<OrumigExperienceProps> = ({ currentTheme
           >
             Experience
           </span>
-          <h2 className="text-3xl md:text-5xl font-bold text-slate-900 mb-6 tracking-tight">
+          <h2 className="text-3xl md:text-5xl font-bold text-white mb-6 tracking-tight">
             CAREER JOURNEY
           </h2>
           <div className={`w-20 h-1.5 ${currentTheme.primaryBg} rounded-full mb-6`} />
-          <p className="text-slate-600 text-lg font-light leading-relaxed">
+          <p className="text-slate-400 text-lg font-light leading-relaxed">
             {ORUMIG_DATA.careerBio}
           </p>
         </div>
@@ -33,7 +33,7 @@ export const OrumigExperience: React.FC<OrumigExperienceProps> = ({ currentTheme
         {/* Horizontal Timeline Track (Left to Right in Descending Order) */}
         <div className="relative mb-16">
           {/* Connecting Axis Bar across desktop */}
-          <div className="hidden md:block absolute top-[22px] left-[10%] right-[10%] h-1 bg-slate-200 -z-0 rounded-full">
+          <div className="hidden md:block absolute top-[22px] left-[10%] right-[10%] h-1 bg-slate-700 -z-0 rounded-full">
             <div className={`h-full ${currentTheme.primaryBg} opacity-60 rounded-full`} />
           </div>
 
@@ -48,13 +48,13 @@ export const OrumigExperience: React.FC<OrumigExperienceProps> = ({ currentTheme
                   <div className="flex items-center justify-between md:justify-start gap-3 mb-5">
                     <div className="flex items-center gap-3">
                       <div
-                        className={`w-6 h-6 rounded-full border-4 border-white ${
+                        className={`w-6 h-6 rounded-full border-4 border-black ${
                           isCurrent
                             ? `${currentTheme.primaryBg} ring-4 ${currentTheme.accentRing} shadow-md`
                             : 'bg-slate-400 shadow-xs'
                         } flex items-center justify-center shrink-0`}
                       />
-                      <span className="text-xs font-mono font-bold uppercase tracking-wider text-slate-500">
+                      <span className="text-xs font-mono font-bold uppercase tracking-wider text-slate-400">
                         {job.period}
                       </span>
                     </div>
@@ -68,13 +68,13 @@ export const OrumigExperience: React.FC<OrumigExperienceProps> = ({ currentTheme
                     )}
 
                     {idx === 0 && (
-                      <div className="hidden md:block flex-1 h-0.5 bg-slate-200 ml-4 rounded-full" />
+                      <div className="hidden md:block flex-1 h-0.5 bg-slate-700 ml-4 rounded-full" />
                     )}
                   </div>
 
                   {/* Horizontal Job Card */}
                   <div
-                    className={`bg-white p-7 sm:p-8 rounded-3xl border border-slate-200/90 shadow-xs hover:-translate-y-1.5 hover:shadow-xl ${currentTheme.cardHoverShadow} transition-all duration-300 flex flex-col justify-between h-full group ${
+                    className={`bg-neutral-950 p-7 sm:p-8 rounded-3xl border border-slate-800/90 shadow-xs hover:-translate-y-1.5 hover:shadow-xl ${currentTheme.cardHoverShadow} transition-all duration-300 flex flex-col justify-between h-full group ${
                       isCurrent ? `border-l-4 ${currentTheme.accentBorder}` : ''
                     }`}
                   >
@@ -88,7 +88,7 @@ export const OrumigExperience: React.FC<OrumigExperienceProps> = ({ currentTheme
                           className="w-12 h-12"
                         />
                         <div className="flex-1">
-                          <h3 className="text-2xl font-bold text-slate-900 leading-tight">
+                          <h3 className="text-2xl font-bold text-white leading-tight">
                             {job.company}
                           </h3>
                           <p className={`${currentTheme.primaryText} font-medium mt-0.5 text-sm`}>
@@ -99,7 +99,7 @@ export const OrumigExperience: React.FC<OrumigExperienceProps> = ({ currentTheme
 
                       {/* Job Description */}
                       {job.description && (
-                        <p className="text-slate-600 text-sm sm:text-base leading-relaxed font-light mt-4">
+                        <p className="text-slate-400 text-sm sm:text-base leading-relaxed font-light mt-4">
                           {job.description}
                         </p>
                       )}
@@ -107,8 +107,8 @@ export const OrumigExperience: React.FC<OrumigExperienceProps> = ({ currentTheme
 
                     {/* Skills Learned Bubbles */}
                     {job.skillsLearned.length > 0 && (
-                    <div className="pt-6 mt-6 border-t border-slate-100">
-                      <div className="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-2.5">
+                    <div className="pt-6 mt-6 border-t border-slate-900">
+                      <div className="text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-2.5">
                         Skills Learned
                       </div>
                       <div className="flex flex-wrap gap-2">
@@ -120,7 +120,7 @@ export const OrumigExperience: React.FC<OrumigExperienceProps> = ({ currentTheme
                             <div
                               className={`w-1.5 h-1.5 rounded-full ${currentTheme.primaryBg} shrink-0`}
                             />
-                            <span className="text-slate-700 text-xs font-semibold whitespace-nowrap">
+                            <span className="text-slate-300 text-xs font-semibold whitespace-nowrap">
                               {skill}
                             </span>
                           </div>
@@ -141,10 +141,10 @@ export const OrumigExperience: React.FC<OrumigExperienceProps> = ({ currentTheme
         >
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-5">
             <div>
-              <h4 className="font-bold text-slate-900 text-base uppercase tracking-wider">
+              <h4 className="font-bold text-white text-base uppercase tracking-wider">
                 Skills Learned
               </h4>
-              <p className="text-xs text-slate-500 mt-0.5">
+              <p className="text-xs text-slate-400 mt-0.5">
                 Competencies developed across customer service, operations, and team collaboration.
               </p>
             </div>
@@ -154,7 +154,7 @@ export const OrumigExperience: React.FC<OrumigExperienceProps> = ({ currentTheme
             {ORUMIG_DATA.competencies.map((skill) => (
               <span
                 key={skill}
-                className={`px-4 py-2 bg-white ${currentTheme.primaryLightText} text-xs font-bold rounded-full border ${currentTheme.accentBorder} uppercase tracking-wider shadow-xs hover:scale-105 transition-transform`}
+                className={`px-4 py-2 bg-neutral-950 ${currentTheme.primaryLightText} text-xs font-bold rounded-full border ${currentTheme.accentBorder} uppercase tracking-wider shadow-xs hover:scale-105 transition-transform`}
               >
                 {skill}
               </span>

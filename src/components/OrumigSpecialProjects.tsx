@@ -52,7 +52,7 @@ export const OrumigSpecialProjects: React.FC<OrumigSpecialProjectsProps> = ({ cu
 
   const podiumStyles: Record<number, { card: string; badge: string; label: string }> = {
     1: { card: 'from-amber-950/40 to-[#0b1220] border-amber-500/50', badge: 'border-amber-500/60 bg-amber-950/60 text-amber-300', label: 'text-amber-300' },
-    2: { card: 'from-slate-800/40 to-[#0b1220] border-slate-500/50', badge: 'border-slate-500/60 bg-slate-800/70 text-slate-200', label: 'text-slate-200' },
+    2: { card: 'from-slate-800/40 to-[#0b1220] border-slate-500/50', badge: 'border-slate-500/60 bg-neutral-800/70 text-slate-200', label: 'text-slate-200' },
     3: { card: 'from-orange-950/40 to-[#0b1220] border-orange-700/50', badge: 'border-orange-700/60 bg-orange-950/60 text-orange-300', label: 'text-orange-400' },
   };
 
@@ -74,7 +74,7 @@ export const OrumigSpecialProjects: React.FC<OrumigSpecialProjectsProps> = ({ cu
   ];
 
   return (
-    <section id="projects" className="py-24 bg-slate-50/50 backdrop-blur-xs scroll-mt-20 relative z-10">
+    <section id="projects" className="py-24 bg-neutral-950/60 backdrop-blur-xs scroll-mt-20 relative z-10">
       <div className="max-w-6xl mx-auto px-6">
         {/* Section Header */}
         <div className="flex flex-col items-center text-center mb-16 max-w-3xl mx-auto">
@@ -83,11 +83,11 @@ export const OrumigSpecialProjects: React.FC<OrumigSpecialProjectsProps> = ({ cu
           >
             Featured Web Application
           </span>
-          <h2 className="text-3xl md:text-5xl font-bold text-slate-900 mb-6 tracking-tight">
+          <h2 className="text-3xl md:text-5xl font-bold text-white mb-6 tracking-tight">
             SPECIAL PROJECTS
           </h2>
           <div className={`w-20 h-1.5 ${currentTheme.primaryBg} rounded-full mb-6`} />
-          <p className="text-lg md:text-xl text-slate-600 leading-relaxed font-light">
+          <p className="text-lg md:text-xl text-slate-400 leading-relaxed font-light">
             Custom sports analytics platform that ranks ESPN fantasy teams (NHL, NFL and NBA) purely on roster strength, separating real talent from schedule luck.
           </p>
         </div>
@@ -96,28 +96,28 @@ export const OrumigSpecialProjects: React.FC<OrumigSpecialProjectsProps> = ({ cu
         <div className="max-w-6xl mx-auto space-y-10">
           {/* Project Overview Card */}
           <div
-            className={`bg-white p-7 sm:p-10 rounded-3xl border border-slate-200/90 shadow-xs hover:-translate-y-1.5 hover:shadow-xl ${currentTheme.cardHoverShadow} transition-all duration-300`}
+            className={`bg-neutral-950 p-7 sm:p-10 rounded-3xl border border-slate-800/90 shadow-xs hover:-translate-y-1.5 hover:shadow-xl ${currentTheme.cardHoverShadow} transition-all duration-300`}
           >
             {/* Project Top Bar */}
-            <div className="flex flex-wrap items-center justify-between gap-4 mb-8 pb-6 border-b border-slate-100">
+            <div className="flex flex-wrap items-center justify-between gap-4 mb-8 pb-6 border-b border-slate-900">
               <div className="flex items-center gap-4">
                 <img
                   src={logoSrc}
                   alt="RosterPower logo"
-                  className="w-14 h-14 rounded-2xl shrink-0 shadow-md border border-slate-200"
+                  className="w-14 h-14 rounded-2xl shrink-0 shadow-md border border-slate-800"
                 />
                 <div>
-                  <h3 className="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">
+                  <h3 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
                     RosterPower — Fantasy Power Rankings
                   </h3>
-                  <p className="text-xs sm:text-sm text-slate-500 font-medium">
+                  <p className="text-xs sm:text-sm text-slate-400 font-medium">
                     ESPN Fantasy Multi-Sport Power Rankings, Trade Analysis & Head-to-Head Comparisons
                   </p>
                 </div>
               </div>
 
               <div className="flex flex-wrap items-center gap-3">
-                <span className="px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider bg-emerald-50 text-emerald-700 border border-emerald-200 shadow-xs flex items-center gap-2">
+                <span className="px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider bg-emerald-950/50 text-emerald-300 border border-emerald-800 shadow-xs flex items-center gap-2">
                   <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
                   Live Production App
                 </span>
@@ -135,21 +135,21 @@ export const OrumigSpecialProjects: React.FC<OrumigSpecialProjectsProps> = ({ cu
             </div>
 
             {/* Core Premise & Why Owen Built It */}
-            <div className="mb-10 bg-slate-50/80 rounded-2xl p-6 sm:p-7 border border-slate-200/80">
-              <h4 className="text-xs font-bold uppercase tracking-wider text-slate-400 mb-2.5">
+            <div className="mb-10 bg-neutral-900/80 rounded-2xl p-6 sm:p-7 border border-slate-800/80">
+              <h4 className="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2.5">
                 Why I Built This Platform
               </h4>
-              <p className="text-slate-700 text-base sm:text-lg leading-relaxed font-light">
+              <p className="text-slate-300 text-base sm:text-lg leading-relaxed font-light">
                 I wanted to create a platform that didn't solely look at win/loss standings and current point totals. Early in the season, raw standings can be misleading—if an elite star player is experiencing a temporary cold streak or bad start, the standings make it look like their owner has a bad team.
               </p>
-              <p className="text-slate-700 text-base sm:text-lg leading-relaxed font-light mt-3">
+              <p className="text-slate-300 text-base sm:text-lg leading-relaxed font-light mt-3">
                 To solve this, I designed an algorithm that factors in not only current-season production, but also historical data from the last few seasons alongside ESPN projections. This normalizes for early-season slumps and reveals each team's true, underlying roster strength.
               </p>
             </div>
 
             {/* 4 Architectural Pillars */}
             <div>
-              <h4 className="text-xs font-bold uppercase tracking-wider text-slate-400 mb-4">
+              <h4 className="text-xs font-bold uppercase tracking-wider text-slate-500 mb-4">
                 Core Methodology & Analytical Pillars
               </h4>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -158,7 +158,7 @@ export const OrumigSpecialProjects: React.FC<OrumigSpecialProjectsProps> = ({ cu
                     key={idx}
                     className={`p-5 rounded-2xl ${currentTheme.accentBgLight} border ${currentTheme.accentBorder} shadow-xs transition-transform hover:scale-[1.01] flex items-start gap-4`}
                   >
-                    <div className="w-12 h-12 rounded-2xl bg-white border border-slate-200/90 p-2 flex items-center justify-center shrink-0 shadow-xs overflow-hidden">
+                    <div className="w-12 h-12 rounded-2xl bg-neutral-950 border border-slate-800/90 p-2 flex items-center justify-center shrink-0 shadow-xs overflow-hidden">
                       <img
                         src={`https://raw.githubusercontent.com/owenrumig/my-website-assets/main/${pillar.image}`}
                         alt={pillar.alt}
@@ -169,10 +169,10 @@ export const OrumigSpecialProjects: React.FC<OrumigSpecialProjectsProps> = ({ cu
                       />
                     </div>
                     <div>
-                      <h5 className="text-sm font-bold text-slate-900 mb-1">
+                      <h5 className="text-sm font-bold text-white mb-1">
                         {pillar.title}
                       </h5>
-                      <p className="text-xs text-slate-600 leading-relaxed font-light">
+                      <p className="text-xs text-slate-400 leading-relaxed font-light">
                         {pillar.desc}
                       </p>
                     </div>

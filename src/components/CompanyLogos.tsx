@@ -26,7 +26,7 @@ export const CompanyLogo: React.FC<CompanyLogoProps> = ({
 
   if (currentSrc && !imgError) {
     return (
-      <div className={`${className} rounded-xl overflow-hidden border border-slate-200/90 shadow-xs bg-white shrink-0 p-0.5 mt-0.5`}>
+      <div className={`${className} rounded-xl overflow-hidden border border-slate-800/90 shadow-xs bg-white shrink-0 p-0.5 mt-0.5`}>
         <img
           src={currentSrc}
           alt={`${companyId} logo`}
@@ -41,7 +41,7 @@ export const CompanyLogo: React.FC<CompanyLogoProps> = ({
   // Exact vector reproductions matching user-uploaded images:
   if (companyId === 'stonebridge-golf-club') {
     return (
-      <div className={`${className} rounded-xl overflow-hidden border border-slate-200 shadow-xs bg-white shrink-0 p-0.5 mt-0.5 flex items-center justify-center`}>
+      <div className={`${className} rounded-xl overflow-hidden border border-slate-800 shadow-xs bg-white shrink-0 p-0.5 mt-0.5 flex items-center justify-center`}>
         <svg viewBox="0 0 200 200" className="w-full h-full" xmlns="http://www.w3.org/2000/svg">
           {/* Circular Crest Outer Navy */}
           <circle cx="100" cy="100" r="96" fill="#142a5c" />
@@ -102,7 +102,7 @@ export const CompanyLogo: React.FC<CompanyLogoProps> = ({
 
   // Exact reproduction of ida.png:
   return (
-    <div className={`${className} rounded-xl overflow-hidden border border-slate-200 shadow-xs bg-[#005fa6] shrink-0 p-1 mt-0.5 flex items-center justify-center`}>
+    <div className={`${className} rounded-xl overflow-hidden border border-slate-800 shadow-xs bg-[#005fa6] shrink-0 p-1 mt-0.5 flex items-center justify-center`}>
       <svg viewBox="0 0 160 160" className="w-full h-full" xmlns="http://www.w3.org/2000/svg">
         <rect width="160" height="160" fill="#005fa6" />
         {/* White background block glow */}

@@ -18,7 +18,7 @@ export const OrumigHero: React.FC<OrumigHeroProps> = ({ currentTheme }) => {
       <div
         className={`absolute top-0 right-0 -mr-20 -mt-20 w-[500px] h-[500px] ${currentTheme.glowBlur2} rounded-full blur-3xl opacity-40 transition-colors duration-500`}
       />
-      <div className="absolute bottom-0 left-0 -ml-20 -mb-20 w-[400px] h-[400px] bg-white rounded-full blur-3xl opacity-60" />
+      <div className="absolute bottom-0 left-0 -ml-20 -mb-20 w-[400px] h-[400px] bg-neutral-950 rounded-full blur-3xl opacity-60" />
 
       <div className="max-w-6xl mx-auto px-6 w-full relative z-10 py-12 md:py-0">
         <div className="flex flex-col md:flex-row items-center justify-between gap-12 md:gap-12">
@@ -26,18 +26,18 @@ export const OrumigHero: React.FC<OrumigHeroProps> = ({ currentTheme }) => {
           <div className="w-full md:w-1/2 text-center md:text-left order-2 md:order-1">
             {/* Pill Badge */}
             <span
-              className={`inline-block py-1.5 px-4 rounded-full bg-white ${currentTheme.primaryText} text-xs font-bold mb-6 shadow-xs border ${currentTheme.accentBorder} uppercase tracking-widest`}
+              className={`inline-block py-1.5 px-4 rounded-full bg-neutral-950 ${currentTheme.primaryText} text-xs font-bold mb-6 shadow-xs border ${currentTheme.accentBorder} uppercase tracking-widest`}
             >
               {ORUMIG_DATA.faculty}
             </span>
 
             {/* Main Name Heading with Pronouns below */}
             <div className="mb-4">
-              <h1 className="text-4xl sm:text-5xl md:text-7xl lg:text-8xl font-bold text-slate-900 tracking-tight leading-none">
+              <h1 className="text-4xl sm:text-5xl md:text-7xl lg:text-8xl font-bold text-white tracking-tight leading-none">
                 {ORUMIG_DATA.name}
               </h1>
               {ORUMIG_DATA.pronouns && (
-                <p className="text-xs sm:text-sm font-medium text-slate-400 mt-2 tracking-wide">
+                <p className="text-xs sm:text-sm font-medium text-slate-500 mt-2 tracking-wide">
                   {ORUMIG_DATA.pronouns}
                 </p>
               )}
@@ -84,10 +84,10 @@ export const OrumigHero: React.FC<OrumigHeroProps> = ({ currentTheme }) => {
               {/* Soft Float Outer Portrait */}
               <div className="relative animate-soft-float">
                 <div
-                  className={`w-64 h-64 sm:w-72 sm:h-72 md:w-[480px] md:h-[480px] rounded-full p-1 bg-white shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] border-[4px] md:border-[8px] ${currentTheme.accentRing} overflow-hidden relative z-10 transition-all duration-700 ease-out group-hover:scale-[1.03] group-hover:shadow-[0_30px_80px_-20px_rgba(0,0,0,0.2)]`}
+                  className={`w-64 h-64 sm:w-72 sm:h-72 md:w-[480px] md:h-[480px] rounded-full p-1 bg-neutral-950 shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] border-[4px] md:border-[8px] ${currentTheme.accentRing} overflow-hidden relative z-10 transition-all duration-700 ease-out group-hover:scale-[1.03] group-hover:shadow-[0_30px_80px_-20px_rgba(0,0,0,0.2)]`}
                 >
                   <div
-                    className={`w-full h-full rounded-full border-[6px] md:border-[12px] border-white overflow-hidden ${currentTheme.accentBgLight}`}
+                    className={`relative w-full h-full rounded-full overflow-hidden ${currentTheme.accentBgLight}`}
                   >
                     <img
                       src={imgSrc}
@@ -95,6 +95,14 @@ export const OrumigHero: React.FC<OrumigHeroProps> = ({ currentTheme }) => {
                       referrerPolicy="no-referrer"
                       onError={() => setImgSrc(ORUMIG_DATA.fallbackImage)}
                       className="w-full h-full object-cover object-center transition-all duration-700 group-hover:scale-105"
+                    />
+                    {/* Soft vignette: fades the white photo background into the dark frame */}
+                    <div
+                      className="absolute inset-0 rounded-full pointer-events-none"
+                      style={{
+                        background:
+                          'radial-gradient(circle closest-side at 50% 50%, rgba(3,7,18,0) 87%, rgba(3,7,18,0.3) 93%, rgba(3,7,18,0.75) 97.5%, rgba(3,7,18,1) 100%)',
+                      }}
                     />
                   </div>
                 </div>

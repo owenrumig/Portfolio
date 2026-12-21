@@ -9,11 +9,11 @@ interface OrumigFooterProps {
 
 export const OrumigFooter: React.FC<OrumigFooterProps> = ({ currentTheme }) => {
   return (
-    <footer className="bg-white py-16 border-t border-slate-100">
+    <footer className="bg-neutral-950 py-16 border-t border-slate-900">
       <div className="max-w-6xl mx-auto px-6">
         <div className="flex flex-col items-center justify-center space-y-8">
           {/* Logo */}
-          <div className="text-2xl font-bold tracking-tight text-slate-900">
+          <div className="text-2xl font-bold tracking-tight text-white">
             {ORUMIG_DATA.name}
             <span className={currentTheme.primaryText}>.</span>
           </div>
@@ -26,7 +26,7 @@ export const OrumigFooter: React.FC<OrumigFooterProps> = ({ currentTheme }) => {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Twitter / X"
-              className={`w-12 h-12 rounded-full ${currentTheme.accentBgLight} border ${currentTheme.accentBorder} flex items-center justify-center text-slate-600 hover:text-black hover:bg-white hover:border-slate-800 hover:shadow-xl hover:scale-110 hover:-translate-y-1 transition-all duration-300 shadow-xs group`}
+              className={`w-12 h-12 rounded-full ${currentTheme.accentBgLight} border ${currentTheme.accentBorder} flex items-center justify-center text-slate-400 hover:text-white hover:bg-neutral-950 hover:border-slate-400 hover:shadow-xl hover:scale-110 hover:-translate-y-1 transition-all duration-300 shadow-xs group`}
             >
               <svg
                 className="w-5 h-5 fill-current transition-colors duration-300"
@@ -43,7 +43,7 @@ export const OrumigFooter: React.FC<OrumigFooterProps> = ({ currentTheme }) => {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn"
-              className={`w-12 h-12 rounded-full ${currentTheme.accentBgLight} border ${currentTheme.accentBorder} flex items-center justify-center text-slate-600 hover:text-black hover:bg-white hover:border-slate-800 hover:shadow-xl hover:scale-110 hover:-translate-y-1 transition-all duration-300 shadow-xs group`}
+              className={`w-12 h-12 rounded-full ${currentTheme.accentBgLight} border ${currentTheme.accentBorder} flex items-center justify-center text-slate-400 hover:text-white hover:bg-neutral-950 hover:border-slate-400 hover:shadow-xl hover:scale-110 hover:-translate-y-1 transition-all duration-300 shadow-xs group`}
             >
               <svg
                 className="w-5 h-5 fill-current transition-colors duration-300"
@@ -58,14 +58,14 @@ export const OrumigFooter: React.FC<OrumigFooterProps> = ({ currentTheme }) => {
             <a
               href={`mailto:${ORUMIG_DATA.email}`}
               aria-label="Email"
-              className={`w-12 h-12 rounded-full ${currentTheme.accentBgLight} border ${currentTheme.accentBorder} flex items-center justify-center text-slate-600 hover:text-black hover:bg-white hover:border-slate-800 hover:shadow-xl hover:scale-110 hover:-translate-y-1 transition-all duration-300 shadow-xs group`}
+              className={`w-12 h-12 rounded-full ${currentTheme.accentBgLight} border ${currentTheme.accentBorder} flex items-center justify-center text-slate-400 hover:text-white hover:bg-neutral-950 hover:border-slate-400 hover:shadow-xl hover:scale-110 hover:-translate-y-1 transition-all duration-300 shadow-xs group`}
             >
               <Mail className="w-5 h-5 stroke-[2.2] transition-colors duration-300" />
             </a>
           </div>
 
           {/* Copyright */}
-          <div className="text-sm text-slate-400 font-light">
+          <div className="text-sm text-slate-500 font-light">
             © {new Date().getFullYear()} {ORUMIG_DATA.name} All rights reserved.
           </div>
         </div>
